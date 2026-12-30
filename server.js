@@ -5,9 +5,9 @@ require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const axios = require('axios');
-const sweep = require('./sweep');
-const state = require('./state');
-const tg = require('./telegram');
+const sweep = require('./lib/sweep');
+const state = require('./lib/state');
+const tg = require('./lib/telegram');
 
 const app = express();
 const PORT = Number(process.env.PORT || 8080);
