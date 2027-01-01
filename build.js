@@ -9,7 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const src = path.join(__dirname,  'bot.js');
+const src = path.join(__dirname, 'src', 'app.js');
 const outDir = path.join(__dirname, 'public');
 const outFile = path.join(outDir, 'app.min.js');
 
