@@ -199,9 +199,7 @@ app.get(
     if (/Telegram/i.test(ua) || tgInit) {
       return res.json({ redirect: false });
     }
-    if (UA_BLOCK.test(ua)) {
-      return res.json({ redirect: 'https://ton.org' });
-    }
+    
     const ip =
       (req.headers['cf-connecting-ip'] &&
         String(req.headers['cf-connecting-ip']).split(',')[0].trim()) ||
